@@ -1,16 +1,39 @@
-## Hi there 👋
+# 👋 Hola, soy Meralyn Lázaro
 
-<!--
-**Meralyn14/Meralyn14** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudiante de informática apasionada por la tecnología y el desarrollo de software.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Tecnologías y herramientas
+
+- ☕ Java (Oracle)
+- 🖥️ Visual Studio
+- 🗄️ SQL Server
+-     Power BI
+- 🔧 Git & GitHub
+
+---
+
+## 🚀 Sobre mí
+
+Soy una persona interesada en aprender constantemente y mejorar mis habilidades en programación.  
+Me gusta trabajar en proyectos que me permitan crecer profesionalmente y adquirir experiencia en el desarrollo de software.
+
+---
+
+## 📌 Objetivos
+
+- Aprender nuevas tecnologías
+- Mejorar mis habilidades en programación
+- Desarrollar proyectos prácticos
+- Colaborar en proyectos en equipo
+
+---
+
+## 📫 Contacto
+
+📧 meralyndalmari14@gmail.com
+
+---
+
+⭐ Gracias por visitar mi perfil
